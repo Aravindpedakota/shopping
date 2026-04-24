@@ -1,0 +1,31 @@
+.footer-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 20px;
+  background-color: #625e6038;
+  color: #0e0e0e;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+}
+.footer-head {
+  font-size: 25px;
+}
+.footer-para {
+  font-size: 15px;
+}
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  margin: 10px;
+}
+
+@media screen, (max-width: 786px) {
+  .footer-head {
+    font-size: 15px;
+  }
+  .footer-para {
+    font-size: 10px;
+  }
+}

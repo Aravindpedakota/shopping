@@ -1,0 +1,113 @@
+/* SingleProduct.css */
+
+.single-product-page {
+  display: flex;
+  flex-direction: column; /* Stacks vertically on mobile */
+  gap: 40px;
+  padding: 40px 20px;
+  max-width: 1200px; /* Prevents it from getting too wide on huge monitors */
+  margin: 0 auto; /* Centers the page */
+}
+
+/* --- Image Section --- */
+.product-image-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8f8f8;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: inset 0px 0px 10px rgba(0, 0, 0, 0.05);
+}
+
+.main-image {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.main-image:hover {
+  transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+/* --- Info Section --- */
+.product-info-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  justify-content: center;
+}
+
+.product-title {
+  font-size: 32px;
+  margin: 0;
+  color: #222;
+  line-height: 1.2;
+}
+
+.product-brand {
+  font-size: 14px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.product-description {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* --- Purchase Area --- */
+.purchase-area {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 10px;
+  padding-top: 20px;
+  border-top: 2px solid #eee;
+}
+
+.product-price {
+  font-size: 32px;
+  font-weight: bold;
+  color: #111;
+  margin: 0;
+}
+
+.add-to-cart-btn.large {
+  padding: 15px 40px;
+  font-size: 18px;
+  background-color: #00ffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  transition:
+    background 0.3s,
+    transform 0.1s;
+}
+
+.add-to-cart-btn.large:hover {
+  background-color: #00cccc;
+}
+
+.add-to-cart-btn.large:active {
+  transform: scale(0.98); /* Satisfying click effect */
+}
+
+/* --- Desktop Layout (Side-by-Side) --- */
+@media (min-width: 768px) {
+  .single-product-page {
+    flex-direction: row; /* Places image and text side-by-side */
+    align-items: stretch;
+  }
+}

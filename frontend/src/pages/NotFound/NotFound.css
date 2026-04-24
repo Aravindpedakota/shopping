@@ -1,0 +1,11 @@
+.notfound-container {
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+  width: 100vw;
+  justify-content: center;
+  align-items: center;
+}
+.notfound-head {
+  color: black;
+}

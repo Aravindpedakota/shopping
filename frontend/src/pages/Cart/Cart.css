@@ -1,0 +1,13 @@
+.cart-container {
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  width: 80vw;
+  padding: 20px;
+  overflow: auto;
+  text-align: center;
+}
+.cart-head {
+  color: black;
+  align-self: flex-start;
+}
