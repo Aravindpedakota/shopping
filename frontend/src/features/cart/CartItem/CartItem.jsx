@@ -5,7 +5,7 @@ const CartItem = ({ eachCartItem }) => {
   const { title, description, images, price } = eachCartItem;
   return (
     <div className="cartitem-main-container">
-      <img src={images[0]} alt={title} style={{ width: "100px" }} />
+      <img src={images[0]} alt={title} />
       <div className="cartitem-content">
         <h1>{title}</h1>
         <p>{description}</p>

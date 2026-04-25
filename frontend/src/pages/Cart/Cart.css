@@ -1,8 +1,10 @@
 .cart-container {
   display: flex;
   flex-direction: column;
-  height: 90vh;
-  width: 80vw;
+  min-height: 90vh;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
   padding: 20px;
   overflow: auto;
   text-align: center;
@@ -10,4 +12,31 @@
 .cart-head {
   color: black;
   align-self: flex-start;
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+.cartlistview-scroll {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+  .cart-container {
+    padding: 16px;
+    min-height: auto;
+  }
+
+  .cart-head {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .cart-container {
+    padding: 12px;
+  }
+
+  .cart-head {
+    font-size: 1.5rem;
+  }
 }

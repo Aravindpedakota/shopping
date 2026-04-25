@@ -6,7 +6,9 @@
   background-color: #625e6038;
   color: #0e0e0e;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-  padding: 10px;
+  padding: 20px;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 .footer-head {
   font-size: 25px;
@@ -16,16 +18,29 @@
 }
 .section {
   display: flex;
-  flex-wrap: wrap;
   flex-direction: column;
+  flex: 1;
+  min-width: 220px;
   margin: 10px;
 }
 
-@media screen, (max-width: 786px) {
+@media screen and (max-width: 786px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 16px;
+    margin: 20px 10px;
+  }
+  .section {
+    width: 100%;
+    margin: 10px 0;
+    align-items: center;
+  }
   .footer-head {
-    font-size: 15px;
+    font-size: 18px;
   }
   .footer-para {
-    font-size: 10px;
+    font-size: 14px;
   }
 }
