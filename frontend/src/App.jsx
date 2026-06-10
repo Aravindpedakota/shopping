@@ -3,10 +3,26 @@ import AppRoutes from "./routes/AppRoutes";
 import Navbar from "./components/Navbar/Navbar";
 import Footer from "./components/Footer/Footer";
 import CartContext from "./context/CartContext";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 const App = () => {
-  const [cartList, setCartList] = useState([]);
+  const [cartList, setCartList] = useState(() => {
+    try {
+      const storedCart = localStorage.getItem("cartList");
+      return storedCart ? JSON.parse(storedCart) : [];
+    } catch (error) {
+      console.error("Failed to load cart from localStorage:", error);
+      return [];
+    }
+  });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem("cartList", JSON.stringify(cartList));
+    } catch (error) {
+      console.error("Failed to save cart to localStorage:", error);
+    }
+  }, [cartList]);
 
   return (
     <Router>
